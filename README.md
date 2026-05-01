@@ -59,7 +59,7 @@ curl -X POST http://localhost:3000/notifications \
 
 ## Архитектура
 
-Сервисы не импортируют код друг друга. Единственная общая зависимость - `libs/common`, где описаны контракт события `TelegramNotificationCreatedEvent`, RabbitMQ exchange/routing/queue defaults и небольшие env helpers.
+Сервисы не импортируют код друг друга. Единственная общая зависимость  `libs/common`, где описаны контракт события `TelegramNotificationCreatedEvent`, RabbitMQ exchange/routing/queue defaults и небольшие env helpers.
 
 Shared contracts:
 
